@@ -1,0 +1,19 @@
+/* LBI staff hub: the few styles the chassis does not carry. CRM forms follow 2human-admin skin.css. */
+.op-form { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px 14px; margin: 0 0 14px; }
+.op-field { display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
+.op-field > span { color: var(--hub-mute); }
+.op-wide, .op-actions { grid-column: 1 / -1; }
+.op-form input, .op-form select, .op-form textarea { padding: 6px 8px; border: 1px solid var(--hub-line); border-radius: 6px; background: var(--hub-bg); color: var(--hub-ink); font: inherit; min-width: 0; }
+.op-rows { display: flex; flex-direction: column; gap: 6px; }
+.op-row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.op-row select, .op-row input { flex: 1 1 140px; }
+.op-actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 4px; }
+.linkbtn.danger { color: #b42318; }
+.pre { white-space: pre-wrap; }
+.mute { color: var(--hub-mute); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; margin: 18px 0; }
+.cards a { display: block; padding: 14px 16px; border: 1px solid var(--hub-line); border-radius: 8px; background: var(--hub-card); color: var(--hub-ink); text-decoration: none; }
+.cards a:hover { border-color: var(--hub-accent); }
+.cards b { display: block; color: var(--hub-head); margin-bottom: 4px; }
+.md { white-space: pre-wrap; word-break: break-word; font: 12.5px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--hub-soft); border-radius: 6px; padding: 12px 14px; margin: 0; max-height: 70vh; overflow: auto; }
+.btnrow { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 18px; }
