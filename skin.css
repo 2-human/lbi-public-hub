@@ -17,3 +17,14 @@
 .cards b { display: block; color: var(--hub-head); margin-bottom: 4px; }
 .md { white-space: pre-wrap; word-break: break-word; font: 12.5px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--hub-soft); border-radius: 6px; padding: 12px 14px; margin: 0; max-height: 70vh; overflow: auto; }
 .btnrow { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 18px; }
+
+/* member conversations (conversations.js) */
+.thread{display:flex;flex-direction:column;gap:10px;max-height:52vh;overflow-y:auto;margin:0 0 18px}
+.tmsg{border:1px solid var(--line, #ddd);border-radius:8px;padding:10px 14px;max-width:85%}
+.tmsg .who{margin:0 0 4px;font-size:12px;font-weight:600;letter-spacing:.04em;opacity:.75}
+.tmsg .txt{white-space:normal;line-height:1.5}
+.tmsg.member{align-self:flex-end;background:rgba(0,36,46,.06)}
+.tmsg.member.team{border-color:#3F7A3D}
+.tmsg.assistant{align-self:flex-start}
+.tmsg.staff{align-self:flex-start;background:rgba(63,122,61,.10);border-color:#A6CFA3}
+.chip.warn{background:#fff4d6;color:#6b4e00}
