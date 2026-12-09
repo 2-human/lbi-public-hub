@@ -12,13 +12,13 @@ window.HUB_CONFIG = {
   brand: { name: 'LBI Consulting', sub: 'Staff hub' },
   tokens: { accent: '#3F7A3D', accentSoft: '#e6efe5', bar: '#00242E', onBar: '#E9EEEC', onBarMute: '#B4C3C3', barLine: '#06303b', barCtl: '#06303b', barHover: '#0b3c49' },
   tokensDark: { accent: '#A6CFA3', accentSoft: '#22331f' },
-  skin: 'skin.css?v=594299db13',
+  skin: 'skin.css?v=e15b94085e',
   storage: { prefix: 'lbi-hub' },
   modules: ['tables'],
   gate: { scripts: ['firebase-config.js?v=a77dd504b4', 'chassis/gate-store.js'], keyDoc: 'hubs/lbi/meta/gate', roles: ['admin', 'team'] },
   data: ['data/core.js', 'data/crm.js', 'data/content.js', 'data/website.js'],
   dataOptional: [],
-  views: ['views.js', 'crm-store.js', 'crm.js', 'conversations.js'],
+  views: ['views.js', 'crm-store.js', 'crm.js', 'conversations.js', 'clients.js'],
   labels: {
     /* the sign-in gate: the only words a signed-out visitor sees, so they live here, not in the bundle */
     gateTitle: 'LBI Consulting · Staff hub',
