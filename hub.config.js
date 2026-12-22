@@ -16,9 +16,9 @@ window.HUB_CONFIG = {
   storage: { prefix: 'lbi-hub' },
   modules: ['tables'],
   gate: { scripts: ['firebase-config.js?v=a77dd504b4', 'chassis/gate-store.js'], keyDoc: 'hubs/lbi/meta/gate', roles: ['admin', 'team'] },
-  data: ['data/core.js', 'data/shared.js', 'data/content.js', 'data/website.js'],
+  data: ['data/core.js', 'data/shared.js', 'data/content.js', 'data/website.js', 'data/topicmap.js'],
   dataOptional: [],
-  views: ['views.js', 'core/crm-store.js', 'core/members.js', 'core/crm.js', 'core/conversations.js', 'core/clients.js'],
+  views: ['views.js', 'core/topic-map.js', 'core/crm-store.js', 'core/members.js', 'core/crm.js', 'core/conversations.js', 'core/clients.js'],
   labels: {
     /* the sign-in gate: the only words a signed-out visitor sees, so they live here, not in the bundle */
     gateTitle: 'LBI Consulting · Staff hub',
