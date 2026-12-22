@@ -1,6 +1,6 @@
 /* LBI Consulting staff hub (hub-chassis 1.6.0, key-gated). Identity, tokens, labels and the one ordered file list.
- * Navigation and words: data/core.js and data/crm.js. Generated: data/content.js and data/website.js
- * (tools/hub/build-data.mjs). CRM records are read live from Firestore and never sit in the bundle. */
+ * Navigation and own words: data/core.js. From the shared core (core/): core/*, data/shared.js. Generated: data/content.js
+ * and data/website.js (tools/hub/build-data.mjs). CRM records are read live from Firestore and never sit in the bundle. */
 window.HUB_CONFIG = {
   id: 'lbi',
   title: 'LBI Consulting · Staff hub',
@@ -12,13 +12,13 @@ window.HUB_CONFIG = {
   brand: { name: 'LBI Consulting', sub: 'Staff hub' },
   tokens: { accent: '#3F7A3D', accentSoft: '#e6efe5', bar: '#00242E', onBar: '#E9EEEC', onBarMute: '#B4C3C3', barLine: '#06303b', barCtl: '#06303b', barHover: '#0b3c49' },
   tokensDark: { accent: '#A6CFA3', accentSoft: '#22331f' },
-  skin: 'skin.css?v=e15b94085e',
+  skin: 'core/skin.css?v=8c95f071aa',
   storage: { prefix: 'lbi-hub' },
   modules: ['tables'],
   gate: { scripts: ['firebase-config.js?v=a77dd504b4', 'chassis/gate-store.js'], keyDoc: 'hubs/lbi/meta/gate', roles: ['admin', 'team'] },
-  data: ['data/core.js', 'data/crm.js', 'data/content.js', 'data/website.js'],
+  data: ['data/core.js', 'data/shared.js', 'data/content.js', 'data/website.js'],
   dataOptional: [],
-  views: ['views.js', 'crm-store.js', 'crm.js', 'conversations.js', 'clients.js'],
+  views: ['views.js', 'core/crm-store.js', 'core/members.js', 'core/crm.js', 'core/conversations.js', 'core/clients.js'],
   labels: {
     /* the sign-in gate: the only words a signed-out visitor sees, so they live here, not in the bundle */
     gateTitle: 'LBI Consulting · Staff hub',
