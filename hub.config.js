@@ -12,13 +12,13 @@ window.HUB_CONFIG = {
   brand: { name: 'LBI Consulting', sub: 'Staff hub' },
   tokens: { accent: '#3F7A3D', accentSoft: '#e6efe5', bar: '#00242E', onBar: '#E9EEEC', onBarMute: '#B4C3C3', barLine: '#06303b', barCtl: '#06303b', barHover: '#0b3c49' },
   tokensDark: { accent: '#A6CFA3', accentSoft: '#22331f' },
-  skin: 'core/skin.css?v=8c95f071aa',
+  skin: 'core/skin.css?v=df0cc086a7',
   storage: { prefix: 'lbi-hub' },
   modules: ['tables'],
   gate: { scripts: ['firebase-config.js?v=a77dd504b4', 'chassis/gate-store.js'], keyDoc: 'hubs/lbi/meta/gate', roles: ['admin', 'team'] },
   data: ['data/core.js', 'data/shared.js', 'data/content.js', 'data/website.js', 'data/topicmap.js', 'data/graph.js'],
   dataOptional: [],
-  views: ['views.js', 'core/topic-map.js', 'core/graph.js', 'core/crm-store.js', 'core/members.js', 'core/crm.js', 'core/conversations.js', 'core/clients.js'],
+  views: ['views.js', 'core/topic-map.js', 'core/graph.js', 'core/teach.js', 'core/crm-store.js', 'core/members.js', 'core/crm.js', 'core/conversations.js', 'core/clients.js'],
   labels: {
     /* the sign-in gate: the only words a signed-out visitor sees, so they live here, not in the bundle */
     gateTitle: 'LBI Consulting · Staff hub',
